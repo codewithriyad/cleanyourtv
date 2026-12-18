@@ -151,6 +151,12 @@
             android:textSize="14sp" />
 
         <TextView
+            android:id="@+id/allInOneChoice"
+            style="@style/SettingsRow"
+            android:layout_marginTop="28dp"
+            android:text="সবকিছু (All-in-One): অ্যাড-অন ও থিম" />
+
+        <TextView
             android:id="@+id/defaultHomeChoice"
             style="@style/SettingsRow"
             android:layout_marginTop="28dp"
